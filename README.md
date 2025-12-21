@@ -45,20 +45,17 @@ Ecological Informatics, under review, 2025.
 
 ### For Hyperspectral Datasets:
 
-**Primary Citation:**
-```
 S. T. Seydi, M. Sadegh and J. Chanussot, "Kolmogorov–Arnold Network for Hyperspectral Change Detection," 
 IEEE Transactions on Geoscience and Remote Sensing, vol. 63, pp. 1-15, 2025, Art no. 5505515, 
 doi: 10.1109/TGRS.2025.3539535.
-```
-
-**Additional Citation:**
-```
+Additional Citation:
 A. Shafique, S. T. Seydi, T. Alipour-Fard, G. Cao and D. Yang, "SSViT-HCD: A Spatial–Spectral 
 Convolutional Vision Transformer for Hyperspectral Change Detection," IEEE Journal of Selected Topics 
 in Applied Earth Observations and Remote Sensing, vol. 16, pp. 6487-6504, 2023, 
 doi: 10.1109/JSTARS.2023.3251646.
-```
+Current Paper (Under Review):
+S. T. Seydi and M. Sadegh, "CrossKAN: A Bivariate Cross KAN Model for Hyperspectral Change Detection," 
+Ecological Informatics, under review, 2025.
 
 
 ## Authors
