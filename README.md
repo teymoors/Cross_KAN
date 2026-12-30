@@ -39,8 +39,16 @@ If you use this code or datasets in your research, please cite:
 
 ### For CrossKAN Model (Under Review):
 ```
-S. T. Seydi and M. Sadegh, "CrossKAN: A Bivariate Cross KAN Model for Hyperspectral Change Detection," 
-Ecological Informatics, under review, 2025.
+Seyd Teymoor Seydi, Mojtaba Sadegh,
+CrossKAN: A bivariate cross KAN model for hyperspectral change detection,
+Ecological Informatics,
+Volume 94,
+2026,
+103627,
+ISSN 1574-9541,
+https://doi.org/10.1016/j.ecoinf.2026.103627.
+(https://www.sciencedirect.com/science/article/pii/S1574954126000336)
+
 ```
 
 ### For Hyperspectral Datasets:
